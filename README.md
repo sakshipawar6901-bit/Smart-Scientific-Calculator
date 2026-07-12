@@ -5,6 +5,7 @@ A modern and responsive scientific calculator built using HTML, CSS Grid, and Ja
 # Features:
 Basic arithmetic operations (+, -, *, /)
 Square root (√)
+
 Square (x²)
 Power function (xʸ)
 Trigonometric functions (sin, cos, tan)
@@ -37,6 +38,6 @@ Run index.html in any modern web browser.
 
 # Project Preview:
 
-Add a screenshot of your calculator in the repository and rename it as screenshot.png.
+Add a screenshot of your calculator in the repository and rename it as screenshot.PNG.
 ![Calculator Screenshot](screenshot.png)
 
