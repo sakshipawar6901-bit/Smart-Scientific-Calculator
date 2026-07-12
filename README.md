@@ -38,6 +38,6 @@ Run index.html in any modern web browser.
 
 # Project Preview:
 
-Add a screenshot of your calculator in the repository and rename it as screenshot.PNG.
+![Smart Scientific Calculator Screenshot](screenshot.PNG)
 ![Calculator Screenshot](screenshot.png)
 
