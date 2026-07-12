@@ -1,18 +1,42 @@
-# Smart-Scientific-Calculator
-A modern web-based scientific calculator built with HTML, CSS, and JavaScript featuring advanced mathematical operations and a toggleable calculation history panel.
+## Smart Scientific Calculator
 
-## Features
-- Basic arithmetic operations (+, -, *, /)
-- Square root and square functions
-- Power function (xʸ)
-- Trigonometric functions (sin, cos, tan)
-- Logarithm function
-- Pi constant (π)
-- Dynamic calculation history
-- Responsive modern UI
+A modern and responsive scientific calculator built using HTML, CSS Grid, and JavaScript.
 
-  
-## Technologies Used
-- HTML5
-- CSS3 (Grid Layout)
-- JavaScript
+# Features:
+Basic arithmetic operations (+, -, *, /)
+Square root (√)
+Square (x²)
+Power function (xʸ)
+Trigonometric functions (sin, cos, tan)
+Logarithm function (log)
+Pi constant (π)
+Dynamic calculation history
+Show/Hide history panel
+Dark/Light theme toggle
+Keyboard support
+Responsive modern user interface
+Error handling for invalid expressions
+
+# Technologies Used:
+HTML5
+CSS3 (Grid Layout)
+JavaScript (DOM Manipulation & Math Functions)
+
+# Project Structure:
+
+Smart-Scientific-Calculator/
+│── index.html
+│── style.css
+│── script.js
+└── README.md
+
+# How to Run
+Download or clone the repository.
+Open the project folder.
+Run index.html in any modern web browser.
+
+# Project Preview:
+
+Add a screenshot of your calculator in the repository and rename it as screenshot.png.
+![Calculator Screenshot](screenshot.png)
+
